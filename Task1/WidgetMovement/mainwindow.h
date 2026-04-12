@@ -1,9 +1,8 @@
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
-
 #include <QMainWindow>
-
-class QTimer;
+#include <QTimer>
+#include <QPushButton>
 
 class MainWindow : public QMainWindow
 {
@@ -12,8 +11,5 @@ class MainWindow : public QMainWindow
 public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
-
-private:
-    QTimer* m_timer = nullptr;
 };
 #endif // MAINWINDOW_H
